@@ -2,4 +2,4 @@
 
 # How we relay to each other
 
-# What does "Done" mean?
+# What does "DONE" mean?
