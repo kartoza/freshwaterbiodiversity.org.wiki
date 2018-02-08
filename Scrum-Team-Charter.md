@@ -9,10 +9,10 @@
 
 # Who is who
 
-__Scrum Master - Nicole__
+__Scrum Master__ - Nicole
 
-__Product Owner - Christian__
+__Product Owner__ - Christian
 
-__Development Team - Tim, Dimas, Irwan, Anita, Alison__
+__Development Team__ - Tim, Dimas, Irwan, Anita, Alison
 
 
