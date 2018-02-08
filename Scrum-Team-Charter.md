@@ -14,6 +14,6 @@ __Scrum Master__ - Nicole
 
 __Product Owner__ - Helen / Christian
 
-__Development Team__ - Tim (senior developer), Dimas (technical lead), Irwan, Anita (search), Alison
+__Development Team__ - Tim [senior developer], Dimas [technical lead], Irwan, Anita [search], Alison
 
 
