@@ -10,5 +10,6 @@ __Scrum Master - Nicole__
 
 __Product Owner - Christian__
 
+__Development Team - Tim, Dimas, Irwan, Anita, Alison__
 
 
